@@ -1,0 +1,5 @@
+cd C:\Users\LENOVO\Desktop\research\nutrition\healthrisk
+
+venv\Scripts\activate
+
+python test_model.py
